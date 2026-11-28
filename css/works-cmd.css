@@ -161,6 +161,13 @@
   transition: filter 0.4s ease;
 }
 
+.works-card__logo--plate {
+  max-width: min(82%, 280px);
+  max-height: 86%;
+  object-fit: contain;
+  background: #fff;
+}
+
 .works-card__arena--preview {
   inset: 0;
 }

@@ -1121,6 +1121,37 @@ body[data-theme="light"] {
   align-items: stretch;
 }
 
+@media (min-width: 769px) {
+  .section--works-roulette {
+    height: 100dvh;
+    max-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: calc(var(--nav-h) + 12px) 0 24px;
+    overflow: hidden;
+  }
+
+  .section--works-roulette .roulette {
+    flex: 1 1 auto;
+    min-height: 0;
+    height: auto;
+    align-items: stretch;
+  }
+
+  .section--works-roulette .roulette__left {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .section--works-roulette .roulette__right {
+    position: relative;
+    top: auto;
+    height: min(62vh, 100%);
+    align-self: center;
+  }
+}
+
 .roulette__preview {
   width: 100%;
   position: relative;
@@ -2660,9 +2691,9 @@ body[data-theme="light"] .geo__faq dd {
   width: 100%;
   margin-top: clamp(28px, 3vw, 40px);
   padding: clamp(18px, 2.5vw, 28px) clamp(20px, 3vw, 36px);
-  border: 1px solid var(--clr-muted-2);
+  border: 1px solid var(--clr-muted);
   background: none;
-  color: var(--clr-dark);
+  color: var(--clr-light);
   font-family: var(--ff-heading);
   font-weight: 700;
   font-size: clamp(18px, 2.2vw, 30px);
@@ -2682,14 +2713,14 @@ body[data-theme="light"] .geo__faq dd {
   content: '';
   position: absolute;
   inset: 0;
-  background: var(--clr-dark);
+  background: var(--clr-light);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.6s var(--ease-out-expo);
 }
 
 .cta-wide:hover::before  { transform: scaleX(1); }
-.cta-wide:hover          { color: var(--clr-light); border-color: var(--clr-dark); }
+.cta-wide:hover          { color: var(--clr-dark); border-color: var(--clr-light); }
 
 .cta-wide__text,
 .cta-wide .cta-arrow {
@@ -2705,8 +2736,8 @@ body[data-theme="light"] .geo__faq dd {
 
 .cta-wide:hover .cta-arrow {
   transform: translate(2px, -2px);
-  border-color: var(--clr-light);
-  color: var(--clr-light);
+  border-color: var(--clr-dark);
+  color: var(--clr-dark);
 }
 
 /* ─── CTA ARROW (About + Contact) ───────────────────── */

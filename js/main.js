@@ -1154,12 +1154,13 @@ document.addEventListener('DOMContentLoaded', () => {
         start: 'top top',
         end:   `+=${(N - 1) * 70}%`,
         pin:   true,
+        pinSpacing: true,
         anticipatePin: 1,
-        scrub: 0.8,
+        scrub: 0.6,
+        invalidateOnRefresh: true,
         onUpdate: (self) => {
           const slot = getSlot(self.progress);
-          const y    = getTrackY(slot);
-          gsap.to(track, { y, duration: 0.4, ease: 'power2.out', overwrite: true });
+          gsap.set(track, { y: getTrackY(slot) });
           styleItems(slot);
           switchCard(Math.round(slot));
         },

@@ -7,7 +7,7 @@ const WORKS_LOGOS = {
   'laetitia-nutrition': { src: 'assets/hero/laetitia-logo.png', max: '72%' },
   'time-saving': { src: 'assets/hero/time-saving-logo.png', max: '58%' },
   'la-marine': { src: 'assets/hero/la-marine-logo.png', max: '62%' },
-  'geostia': { src: 'assets/hero/geostia-logo.png', max: '54%' },
+  'geostia': { src: 'assets/hero/geostia-logo.png', max: '82%', plate: true },
 };
 
 const bounceStates = new WeakMap();
@@ -31,7 +31,7 @@ function buildWorksCards(mountEl) {
             <img class="works-card__preview" src="${logo.src}" alt="" width="640" height="360" loading="lazy" />
           </div>`
         : `<div class="works-card__arena" data-bounce-arena>
-            <img class="works-card__logo" src="${logo.src}" alt="" width="200" height="200" loading="lazy" style="--logo-max:${logo.max}" />
+            <img class="works-card__logo${logo.plate ? ' works-card__logo--plate' : ''}" src="${logo.src}" alt="" width="200" height="200" loading="lazy" style="--logo-max:${logo.max}" />
           </div>`
       : `<div class="works-card__arena" data-bounce-arena>
           <span class="works-card__logo-fallback" aria-hidden="true">${p.title.charAt(0)}</span>
