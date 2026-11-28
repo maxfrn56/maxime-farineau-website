@@ -7,6 +7,7 @@ const WORKS_LOGOS = {
   'laetitia-nutrition': { src: 'assets/hero/laetitia-logo.png', max: '72%' },
   'time-saving': { src: 'assets/hero/time-saving-logo.png', max: '58%' },
   'la-marine': { src: 'assets/hero/la-marine-logo.png', max: '62%' },
+  'geostia': { src: 'assets/hero/geostia-logo.png', max: '54%' },
 };
 
 const bounceStates = new WeakMap();
