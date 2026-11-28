@@ -7,7 +7,7 @@ window.MF_SEO = {
   ogImageWidth: 1200,
   ogImageHeight: 630,
   home: {
-    title: 'Maxime Farineau | Développeur Web Full Stack Freelance — Biarritz',
+    title: 'Maxime Farineau | Développeur Web & GEO — Biarritz',
     description:
       'Développeur web full stack à Biarritz. Sites, e-commerce, applications et audits GEO : visibilité de votre marque dans ChatGPT, Gemini, Perplexity et Google AI Overviews.',
     path: '/',

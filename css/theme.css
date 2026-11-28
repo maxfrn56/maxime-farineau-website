@@ -169,6 +169,10 @@ body[data-theme="light"] .statement__row-idx {
   color: rgba(10, 10, 10, 0.35);
 }
 
+body[data-theme="light"] .statement__row-text {
+  color: rgba(10, 10, 10, 0.88);
+}
+
 body[data-theme="light"] .statement__terminal-footer {
   border-top-color: rgba(10, 10, 10, 0.1);
   color: rgba(10, 10, 10, 0.4);

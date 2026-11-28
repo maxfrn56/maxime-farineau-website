@@ -251,7 +251,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const heroLines    = document.querySelectorAll('.hero__line[data-split]');
   const allHeroChars = [];
   heroLines.forEach(line => {
-    const split = new SplitType(line, { types: 'chars' });
+    const split = new SplitType(line, { types: 'words,chars' });
     gsap.set(split.chars, { y: 56, opacity: 0 });
     allHeroChars.push(...split.chars);
   });
@@ -1357,7 +1357,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.querySelectorAll('.hero__line[data-split]').forEach((line) => {
       if (!line.querySelector('.char')) {
-        const split = new SplitType(line, { types: 'chars' });
+        const split = new SplitType(line, { types: 'words,chars' });
         gsap.set(split.chars, { y: 0, opacity: 1 });
       } else {
         gsap.set(line.querySelectorAll('.char'), { y: 0, opacity: 1 });

@@ -587,6 +587,15 @@ body[data-theme="light"] {
   display: inline-block;
 }
 
+.hero__title .word {
+  margin-right: 0.28em;
+  white-space: nowrap;
+}
+
+.hero__title .word:last-child {
+  margin-right: 0;
+}
+
 /* ─ INTRO PANEL (right column) ──────────────────────── */
 /* Note: base flex rules are in .hero__body > .hero__intro above */
 .hero__intro {
@@ -1795,11 +1804,56 @@ body[data-theme="light"] {
 body[data-theme="light"] .geo__card {
   background: #f5f2eb;
   border-color: rgba(0, 0, 0, 0.1);
+  color: #0A0A0A;
 }
 
 body[data-theme="light"] .geo__lead,
-body[data-theme="light"] .geo__card h3 {
-  color: var(--clr-light);
+body[data-theme="light"] .geo__card h3,
+body[data-theme="light"] .geo__faq dt {
+  color: #0A0A0A;
+}
+
+body[data-theme="light"] .geo__card p,
+body[data-theme="light"] .geo__faq dd {
+  color: #3f3f3a;
+}
+
+.geo__faq {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  max-width: 72ch;
+  margin: 8px 0 36px;
+}
+
+.geo__faq dl {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.geo__faq-heading {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clr-code);
+}
+
+.geo__faq dt {
+  font-family: var(--ff-heading);
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.geo__faq dd {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--clr-muted);
 }
 
 @media (max-width: 900px) {
@@ -1891,7 +1945,7 @@ body[data-theme="light"] .geo__card h3 {
   gap: 16px;
   position: relative;
   overflow: hidden;
-  color: var(--clr-dark);
+  color: var(--clr-light);
   padding: 0;
   text-align: left;
   -webkit-appearance: none;
@@ -1916,7 +1970,7 @@ body[data-theme="light"] .geo__card h3 {
   left: 0;
   width: 100%;
   height: 1px;
-  background: var(--clr-dark);
+  background: var(--clr-light);
   transform: scaleX(0);
   transform-origin: right;
   transition: transform 0.5s var(--ease-out-expo);
@@ -1938,7 +1992,7 @@ body[data-theme="light"] .geo__card h3 {
   gap: 16px;
   font-family: var(--ff-mono);
   font-size: 11px;
-  color: var(--clr-muted-2);
+  color: var(--clr-muted);
 }
 
 .contact__info-label {
@@ -2330,7 +2384,7 @@ body[data-theme="light"] .geo__card h3 {
 
   .hero__line {
     white-space: normal;
-    overflow-wrap: anywhere;
+    overflow-wrap: normal;
   }
 
   .hero__line--italic {
@@ -2678,7 +2732,7 @@ body[data-theme="light"] .geo__card h3 {
 
 .contact__email:hover .cta-arrow {
   transform: translate(2px, -2px);
-  border-color: var(--clr-dark);
+  border-color: var(--clr-light);
 }
 
 /* ══════════════════════════════════════════════════════
@@ -2844,8 +2898,8 @@ body[data-theme="light"] .geo__card h3 {
 }
 
 .section--light .btn-outline {
-  border-color: var(--clr-muted-2);
-  color: var(--clr-muted-2);
+  border-color: var(--clr-muted);
+  color: var(--clr-muted);
 }
 
 .section--light .btn-outline::before {
@@ -2870,7 +2924,7 @@ body[data-theme="light"] .geo__card h3 {
   display: flex;
   align-items: center;
   gap: 16px;
-  color: var(--clr-dark);
+  color: var(--clr-light);
   -webkit-appearance: none;
   appearance: none;
 }
@@ -2878,13 +2932,13 @@ body[data-theme="light"] .geo__card h3 {
 .contact__mail-link {
   font-family: var(--ff-mono);
   font-size: 11px;
-  color: var(--clr-muted-2);
+  color: var(--clr-muted);
   letter-spacing: 0.05em;
   text-decoration: underline;
   text-underline-offset: 3px;
   transition: color 0.3s;
 }
-.contact__mail-link:hover { color: var(--clr-dark); }
+.contact__mail-link:hover { color: var(--clr-light); }
 
 /* ─── NAV CONTACT BUTTON ─────────────────────────────── */
 .nav__contact-btn {

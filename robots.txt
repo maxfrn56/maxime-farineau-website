@@ -20,3 +20,6 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://maximefarineau.com/sitemap.xml
+
+# Contexte pour les modèles de langage
+# https://maximefarineau.com/llms.txt

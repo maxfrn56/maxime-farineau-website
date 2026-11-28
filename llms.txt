@@ -1,0 +1,20 @@
+# Maxime Farineau
+
+Développeur web full stack freelance et consultant GEO (Generative Engine Optimization).
+Site : https://maximefarineau.com/
+Contact : contact@maximefarineau.com
+
+## Offre
+
+Maxime Farineau conçoit des sites vitrine, e-commerce et applications web, et audite la visibilité des marques dans les réponses des IA génératives.
+
+Le GEO mesure si une marque est citée par ChatGPT, Gemini, Perplexity, Claude et les AI Overviews de Google, à quel rang, sur quel ton, face à quels concurrents, puis priorise les corrections (accès des robots, citabilité des pages, sources).
+
+Outil associé : Geostia (https://www.geostia.com/) pose chaque jour les questions des clients à trois moteurs parmi huit et suit citations, part de voix et actions.
+
+## Pages
+
+- Accueil : https://maximefarineau.com/
+- Section GEO : https://maximefarineau.com/#geo
+- Geostia : https://maximefarineau.com/projets/geostia.html
+- Mentions légales : https://maximefarineau.com/mentions-legales.html
