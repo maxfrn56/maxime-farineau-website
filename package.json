@@ -1,14 +1,17 @@
 {
   "name": "maxime-farineau-portfolio",
-  "version": "1.0.0",
-  "description": "Portfolio Maxime Farineau — serveur de contact Resend",
+  "version": "2.0.0",
+  "description": "Site de Maxime Farineau — développeur web full stack & consultant GEO à Biarritz",
   "main": "server.js",
   "scripts": {
     "start": "NODE_ENV=production node server.js",
-    "dev": "nodemon server.js",
-    "contact-server": "node server.js",
-    "generate:projects": "node scripts/generate-project-pages.mjs",
+    "dev": "nodemon server.js --ignore content/ --ignore src/ --ignore '*.html'",
+    "build": "node scripts/build.mjs",
+    "media": "node scripts/optimize-media.mjs",
     "generate:og": "python3 scripts/generate-og-image.py"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "dependencies": {
     "cors": "^2.8.5",

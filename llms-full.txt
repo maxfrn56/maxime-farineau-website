@@ -1,0 +1,427 @@
+# Maxime Farineau — contenu complet du site
+
+> Maxime Farineau est développeur web full stack freelance et consultant GEO à Biarritz. Il conçoit des sites vitrines, des boutiques en ligne et des applications web sur mesure pour les entreprises du Pays Basque et de toute la France, et audite la façon dont les marques sont citées par ChatGPT, Gemini, Perplexity et les AI Overviews de Google. Il est le cofondateur de Geostia, un logiciel de suivi de la visibilité dans les IA.
+
+Dernière mise à jour : 2026-12-06
+Source : https://maximefarineau.com/
+
+## Identité
+
+- Nom : Maxime Farineau
+- Activité : Développeur web full stack freelance et consultant GEO
+- Statut : freelance (entreprise individuelle), SIRET 95301853800025
+- Lieu : Biarritz (64200), Pays Basque, Pyrénées-Atlantiques, France
+- Zone d'intervention : Biarritz, Anglet, Bayonne, Bidart, Guéthary, Saint-Jean-de-Luz, Hendaye ; france entière, à distance
+- E-mail : contact@maximefarineau.com
+- Téléphone : 06 69 34 74 43
+- LinkedIn : https://www.linkedin.com/in/maxime-farineau-5a2b3b228/
+- GitHub : https://github.com/maxfrn56
+
+## Services
+
+### Création de site internet à Biarritz
+Page : https://maximefarineau.com/services/creation-site-internet-biarritz.html
+
+Je crée des sites vitrines sur mesure pour les commerces, restaurants, indépendants et PME de Biarritz et du Pays Basque. Chaque site est conçu pour être trouvé sur Google, compris par les IA et simple à mettre à jour. Le tarif démarre à 700 € et la mise en ligne prend environ 4 semaines.
+
+- Tarif : à partir de 700 €
+- Délai indicatif : 4 semaines
+- Architecture SEO et structure sémantique dès le wireframe
+- Design sur mesure et micro-interactions fluides
+- CMS ou stack React / Next.js selon vos besoins
+- Formulaires, statistiques et outils tiers connectés
+- Référencement local : fiche Google, données structurées, pages par activité
+- Formation à la prise en main incluse
+
+Pour qui : Restaurants, commerces, artisans, professions libérales, coachs et indépendants qui ont besoin d'une présence en ligne claire, et d'être trouvés quand on cherche leur activité à Biarritz, Anglet ou Bayonne.
+
+**Combien coûte un site vitrine à Biarritz ?**
+Un site vitrine sur mesure démarre à 700 €. Le prix dépend du nombre de pages, du design et des fonctionnalités : réservation, blog, multilingue. Vous recevez un devis détaillé après un premier échange.
+
+**En combien de temps le site est-il en ligne ?**
+Comptez environ 4 semaines entre la validation du devis et la mise en ligne d'un site vitrine, à condition que les contenus (textes, photos) soient prêts.
+
+**Pourrai-je modifier le site moi-même ?**
+Oui. Selon le projet, le site est livré avec un CMS ou un back-office sur mesure, et une formation à la prise en main est incluse.
+
+### Création de site e-commerce à Biarritz et au Pays Basque
+Page : https://maximefarineau.com/services/site-e-commerce.html
+
+Je développe des boutiques en ligne sur Shopify, PrestaShop ou sur mesure (Node.js, React) pour les marques et commerçants du Pays Basque et d'ailleurs. Le tunnel de commande est conçu d'abord pour le mobile, le paiement passe par un prestataire sécurisé comme Stripe, et vous gérez produits et commandes vous-même. Le tarif démarre à 1 800 € pour une mise en ligne en 8 semaines environ.
+
+- Tarif : à partir de 1 800 €
+- Délai indicatif : 8 semaines
+- Shopify, PrestaShop ou solution sur mesure Node.js / React
+- Tunnel de commande optimisé pour le mobile
+- Paiement sécurisé (Stripe), livraison et retours paramétrés
+- Connexion ERP, stock et logistique si besoin
+- Suivi des ventes et statistiques e-commerce
+
+Pour qui : Marques, créateurs, restaurants et commerces qui veulent vendre en ligne : catalogue, commande à emporter, click and collect ou boutique complète.
+
+**Shopify, PrestaShop ou sur mesure : que choisir ?**
+Shopify convient pour démarrer vite avec un catalogue simple. PrestaShop offre plus de contrôle sur le catalogue et l'hébergement. Le sur mesure se justifie quand la vente est liée à un métier précis, comme la commande en ligne d'un restaurant. Le choix se fait après un échange sur votre activité.
+
+**Combien coûte une boutique en ligne ?**
+Une boutique en ligne démarre à 1 800 €. Le budget dépend de la plateforme, du nombre de produits, des modes de livraison et des connexions avec vos outils (stock, facturation).
+
+### Développement d’application web et de SaaS sur mesure
+Page : https://maximefarineau.com/services/application-web-sur-mesure.html
+
+Je conçois et développe des applications web sur mesure : outils métier, back-offices, plateformes de réservation et SaaS complets. Je couvre tout le cycle, de la conception produit au déploiement, avec React ou Next.js côté interface et Node.js ou Python côté serveur. Trois SaaS livrés en donnent la mesure : Geostia, Time Saving et SimplyLeads.
+
+- Tarif : sur devis
+- Délai indicatif : 12 semaines
+- Architecture React / Next.js et API Node.js ou Python
+- Authentification, rôles, tableaux de bord et workflows
+- API REST ou GraphQL et connexion aux services tiers
+- Déploiement cloud, intégration continue et supervision
+- Documentation technique et passation à votre équipe
+
+Pour qui : Entreprises qui veulent remplacer un tableur ou un logiciel inadapté par un outil à leur main, et porteurs de projet qui lancent un SaaS.
+
+**Combien de temps faut-il pour développer une application web ?**
+Une première version utilisable demande en général autour de 12 semaines. Le calendrier précis dépend du périmètre : nombre d'écrans, rôles utilisateurs, intégrations.
+
+**Quelles technologies pour une application web ?**
+React ou Next.js pour l'interface, Node.js ou Python pour le serveur, PostgreSQL pour les données. Le choix final dépend de votre équipe, de vos outils existants et des intégrations à prévoir.
+
+### Audit GEO : votre marque est-elle citée par les IA ?
+Page : https://maximefarineau.com/services/audit-geo.html
+
+Un audit GEO mesure si les IA génératives citent votre marque quand vos clients leur posent leurs questions, à quel rang, sur quel ton et face à quels concurrents. Je teste vos requêtes métier sur plusieurs modèles, je vérifie que vos pages sont lisibles et citables par les robots IA, puis je vous remets un plan d'actions priorisé. Le suivi dans la durée se fait avec Geostia, le logiciel que j'ai cofondé.
+
+- Tarif : sur devis
+- Audit multi-modèles : mention, position, tonalité, sources et concurrents
+- Accès des robots IA (GPTBot, ClaudeBot, PerplexityBot) et contenu lisible sans JavaScript
+- Citabilité : réponses directes, structure, JSON-LD et signaux d’entité
+- Plan d’amélioration priorisé, pas une simple liste de mots-clés
+- Suivi quotidien possible avec Geostia
+
+Pour qui : Marques, SaaS, e-commerçants et entreprises locales dont les clients demandent déjà conseil à ChatGPT ou Perplexity avant de choisir un prestataire.
+
+**Quelle différence entre SEO et GEO ?**
+Le SEO vise le classement d'une page dans les résultats de Google. Le GEO vise la citation de votre marque dans la réponse rédigée par une IA. Les deux se complètent : une page bien structurée et citée par des sources fiables sert l'un et l'autre.
+
+**Quelles IA sont testées lors d’un audit GEO ?**
+L'audit porte sur ChatGPT, Gemini, Perplexity, Claude et les AI Overviews de Google. Geostia permet ensuite de suivre trois moteurs au choix parmi huit, chaque jour.
+
+**Un audit GEO garantit-il d’être cité ?**
+Non. L'audit mesure votre situation et classe les actions par priorité. La mesure est disponible tout de suite, mais aucun délai ne peut être garanti pour l'effet des actions, car chaque modèle évolue à son rythme.
+
+### Intégration d’IA et automatisation pour les entreprises
+Page : https://maximefarineau.com/services/integration-ia.html
+
+J'intègre des modèles d'IA dans vos outils existants : assistants qui répondent à partir de vos documents, qualification automatique de prospects, rédaction d'e-mails personnalisés, reporting. Je travaille avec les modèles d'OpenAI, d'Anthropic, de Google (Gemini) ou open source, avec un hébergement européen possible. Un premier prototype est en général livré en 3 semaines.
+
+- Tarif : sur devis
+- Délai indicatif : 3 semaines pour un prototype
+- Chatbots et RAG sur vos documents internes
+- Automatisation CRM, support et reporting
+- OpenAI, Anthropic, Gemini ou modèles open source
+- Conformité RGPD et hébergement en Europe possible
+
+Pour qui : Équipes commerciales, support et opérations qui perdent du temps sur des tâches répétitives : recherche de prospects, tri de demandes, saisie, comptes rendus.
+
+**Mes données sont-elles envoyées à des tiers ?**
+Cela dépend du modèle choisi. Quand la confidentialité l'exige, l'intégration s'appuie sur un hébergement européen ou sur un modèle open source hébergé chez vous. Ce point est tranché avant tout développement.
+
+### API & intégrations
+
+Reliez votre site ou votre application à vos outils : CRM, paiement, ERP, newsletter, automatisations.
+
+- Tarif : sur devis
+- Délai indicatif : 3 semaines
+- API REST, GraphQL et webhooks sur mesure
+- Stripe, PayPal, HubSpot, Notion, Airtable, Zapier / Make
+- Synchronisation CRM, stocks, facturation et e-mailing
+- Documentation OpenAPI et tests d’intégration
+- Sécurisation des clés, journaux et gestion des erreurs
+
+### SEO & référencement local
+
+Un référencement naturel durable sur Google, et une présence locale solide à Biarritz et au Pays Basque.
+
+- Tarif : sur devis
+- Délai indicatif : Audit en 10 jours
+- Audit SEO technique, sémantique et concurrentiel
+- Balises, maillage interne, sitemap et données structurées
+- Google Search Console et suivi des positions
+- Contenus alignés sur l’intention de recherche
+- SEO local : fiche Google Business, avis, citations locales
+
+### UX/UI & design
+
+Interfaces claires et identité visuelle cohérente, du wireframe au design system.
+
+- Tarif : sur devis
+- Délai indicatif : Maquette en 2 semaines
+- Wireframes, prototypes Figma et tests utilisateurs
+- Design system, typographie et palette sur mesure
+- Interface responsive pensée d’abord pour le mobile
+- Accessibilité : contrastes, navigation au clavier
+- Passation développeur et exports
+
+### Maintenance & évolution
+
+Votre site reste sécurisé, rapide et à jour : corrections, évolutions et supervision.
+
+- Tarif : sur devis
+- Correctifs, mises à jour de sécurité et dépendances
+- Supervision de la disponibilité et des performances
+- Petites évolutions fonctionnelles et de contenu
+- Sauvegardes automatiques et plan de reprise
+- Rapport mensuel et point de suivi
+
+
+## Méthode
+
+1. **Échange et cadrage.** On parle de votre activité, de vos clients et de ce que le site doit accomplir. Vous recevez un devis détaillé.
+2. **Structure et maquette.** Je pose l'arborescence, la structure SEO et le design. Vous validez la maquette avant le développement.
+3. **Développement.** Je développe le site et vous montre l'avancement à chaque étape clé.
+4. **Mise en ligne et suivi.** Mise en production, formation à la prise en main, puis maintenance et évolutions si vous le souhaitez.
+
+## Projets réalisés
+
+### Saline Ceviche Bar — Vitrine, réservation et commande en ligne pour un restaurant de Biarritz
+Page : https://maximefarineau.com/projets/saline-ceviche.html
+Site en ligne : https://www.salinebiarritz.com/
+
+- Client : Saline Ceviche Bar
+- Secteur : Restauration
+- Lieu : Biarritz
+- Année : 2024
+- Type : Site restaurant · commande en ligne
+- Technologies : Node.js, Stripe, GSAP
+
+Saline Ceviche Bar est un restaurant de ceviche et de cuisine du monde situé au 62 rue Gambetta, à Biarritz. J'ai conçu et développé son site : une vitrine immersive, la réservation de table, la commande en ligne avec paiement Stripe, et un back-office où l'équipe gère elle-même la carte et les réservations.
+
+**L'enjeu.** Un restaurant a trois publics sur son site : celui qui découvre l'adresse, celui qui veut réserver ce soir, et celui qui commande à emporter. Les trois parcours devaient tenir dans un même site sans l'alourdir, et l'équipe devait pouvoir changer la carte sans passer par un développeur.
+
+**La solution.** Le site s'ouvre sur l'univers du lieu, avec deux actions toujours visibles : réserver une table et commander en ligne. La commande passe par un panier et un paiement Stripe ; chaque paiement confirmé est synchronisé avec le serveur par webhook. Côté restaurant, un back-office permet de modifier la carte et de suivre les réservations.
+
+**Ce qui a été livré :**
+- Vitrine immersive : Présentation du lieu, de la carte et de l'esprit du restaurant, avec des animations GSAP qui accompagnent le défilement.
+- Réservation de table : Le client réserve en ligne ; le restaurant retrouve les demandes dans son back-office.
+- Commande en ligne : Panier, récapitulatif et paiement sécurisé par Stripe, pensés d'abord pour le mobile.
+- Back-office restaurateur : Gestion de la carte et des réservations par l'équipe, sans intervention technique.
+- API et paiement : API REST développée sur Node.js, intégration de Stripe Checkout et synchronisation par webhooks.
+
+**Rôle de Maxime Farineau.** Conception produit, développement full stack et intégration de Stripe : la vitrine, l'API, l'espace restaurateur et le tunnel de commande.
+
+### Cap'Nage — Site et réservation de créneaux pour une maître-nageuse du Pays Basque
+Page : https://maximefarineau.com/projets/cap-nage.html
+Site en ligne : https://www.cap-nage.fr/
+
+- Client : Cap'Nage
+- Secteur : Sport & bien-être
+- Lieu : Anglet · Biarritz · Bayonne
+- Année : 2024
+- Type : Site & réservation en ligne
+- Technologies : React, Node.js, PostgreSQL
+
+Cap'Nage est l'activité d'une maître-nageuse sauveteuse du Pays Basque, qui donne des cours de natation particuliers et collectifs, de l'aquafitness et de la préparation sportive à Anglet, Biarritz et Bayonne, en piscine comme dans l'océan. J'ai conçu son site et son parcours de réservation de créneaux en ligne.
+
+**L'enjeu.** L'offre est variée : enfants, adultes qui ont peur de l'eau, sportifs, groupes, à domicile ou en piscine. Le visiteur devait trouver la prestation qui lui correspond en quelques secondes, puis réserver un créneau sans échange de messages.
+
+**La solution.** La page d'accueil pose deux choix clairs : réserver un créneau ou choisir son activité. Les prestations sont rangées par situation (séance individuelle, séances collectives, prestations particulières) et chaque page mène à la réservation. Un blog et une page de présentation installent la confiance avant la prise de contact.
+
+**Ce qui a été livré :**
+- Prestations par situation : Séance individuelle, séances collectives et prestations particulières, chacune avec sa page.
+- Réservation de créneaux : Le visiteur réserve en ligne depuis n'importe quelle page du site.
+- Blog : Articles autour de la natation et du bien-être aquatique, qui nourrissent le référencement local.
+- Interface responsive : Parcours conçu d'abord pour le mobile, puis décliné sur tablette et ordinateur.
+
+**Rôle de Maxime Farineau.** Conception UX/UI, design system, architecture front-end et intégration de l'API de réservation.
+
+### SimplyLeads — Un SaaS de prospection pour freelances et petites entreprises
+Page : https://maximefarineau.com/projets/simply-leads.html
+Site en ligne : https://www.simplyleads.fr/
+
+- Client : SimplyLeads
+- Secteur : SaaS · prospection
+- Lieu : France
+- Année : 2025
+- Type : SaaS · application web
+- Technologies : Next.js, TypeScript, Prisma
+
+SimplyLeads est un outil en ligne qui aide les freelances et les petites entreprises à trouver des clients : il identifie des prospects qualifiés à partir de données publiques et les range dans un tableau de bord. J'ai conçu le produit et développé l'application de bout en bout.
+
+**L'enjeu.** La prospection prend des heures à un indépendant. Il fallait un produit qu'une personne seule prend en main rapidement, qui ne s'appuie que sur des données publiques, conforme au RGPD et sans engagement.
+
+**La solution.** L'application repose sur un tableau de bord unique : on lance une recherche, on qualifie les prospects, on exporte ou on transmet vers son CRM et son outil d'e-mailing. Le parcours d'inscription a été travaillé pour mener vite à une première recherche.
+
+**Ce qui a été livré :**
+- Recherche de prospects : Prospects identifiés à partir de données publiques uniquement.
+- Tableau de bord : Suivi des prospects, des statuts et des campagnes sur un seul écran.
+- Automatisations et exports : Exports et connexions vers les CRM et outils d'e-mailing.
+- Comptes et authentification : Inscription, connexion et gestion du compte développées sur mesure.
+- Supervision : Suivi de l'usage et de la santé de l'application.
+
+**Rôle de Maxime Farineau.** Design produit, développement full stack et parcours d'inscription d'un SaaS B2B.
+
+### JMMC Shop — Une boutique en ligne PrestaShop pour une marque de maroquinerie
+Page : https://maximefarineau.com/projets/jmmc-shop.html
+Site en ligne : https://www.jmmcshop.com/fr/
+
+- Client : JMMC Shop
+- Secteur : Maroquinerie
+- Lieu : France
+- Année : 2024
+- Type : E-commerce · PrestaShop
+- Technologies : PrestaShop, Stripe, JavaScript
+
+JMMC Shop vend des sacs et de la petite maroquinerie en cuir, sous la promesse d'un savoir-faire italien pour l'élégance du quotidien. J'ai mis en place sa boutique en ligne sur PrestaShop : mise en scène des collections, fiches produit, paiement et livraison.
+
+**L'enjeu.** Pour un produit en cuir vendu en ligne, la photo et le détail font la vente. La boutique devait donner de la place aux collections tout en gardant un parcours d'achat court, en français comme en anglais.
+
+**La solution.** La page d'accueil met les collections en avant comme un éditorial, puis mène aux catégories : sacs à main, sacs à dos, bandoulières, petite maroquinerie. Le paiement est sécurisé par Stripe, la livraison et les retours sont paramétrés dans PrestaShop, et la marque gère elle-même son catalogue.
+
+**Ce qui a été livré :**
+- Mise en scène des collections : Gabarits de collection et de fiche produit pensés pour la photo.
+- Catalogue PrestaShop : Catégories, déclinaisons, stocks et promotions gérés par la marque.
+- Paiement et livraison : Paiement sécurisé par Stripe, frais de port et retours paramétrés.
+- Français et anglais : Boutique disponible dans les deux langues.
+- Prise en main : Formation et documentation pour gérer la boutique au quotidien.
+
+**Rôle de Maxime Farineau.** Mise en place de la boutique, direction visuelle, paramétrage du paiement et de la livraison, formation.
+
+### Laetitia Nutrition — Un site vitrine et un blog pour une diététicienne indépendante
+Page : https://maximefarineau.com/projets/laetitia-nutrition.html
+
+- Client : Laetitia Nutrition
+- Secteur : Santé & nutrition
+- Lieu : France
+- Année : 2025
+- Type : Site vitrine & blog
+- Technologies : Astro, Tailwind CSS, MDX
+
+Laetitia Nutrition est le site d'une diététicienne indépendante. J'ai conçu son identité en ligne, son site vitrine et son blog, avec deux objectifs : rassurer avant la première consultation et être trouvée par les patients de sa ville.
+
+**L'enjeu.** On choisit une diététicienne sur la confiance. Le site devait dire clairement qui elle est et comment se passe un suivi, puis rendre la prise de rendez-vous évidente, sans jargon médical.
+
+**La solution.** Un site léger, rapide et lisible : présentation, accompagnements, blog rangé par catégories et formulaire de prise de rendez-vous. Les articles sont rédigés en Markdown, ce qui permet de publier sans toucher au code, et chaque page porte les données de référencement local.
+
+**Ce qui a été livré :**
+- Identité en ligne : Palette, typographie et ton accordés au métier.
+- Site vitrine responsive : Présentation, accompagnements et informations pratiques.
+- Blog par catégories : Articles en Markdown (MDX), simples à publier.
+- Prise de rendez-vous : Formulaire de contact et de demande de rendez-vous.
+- SEO local et performance : Balises, données structurées et pages rapides à charger.
+
+**Rôle de Maxime Farineau.** Identité en ligne, site vitrine et blog, avec un travail sur le référencement local, l'accessibilité et la prise de contact.
+
+### Time Saving — Un CRM qui trouve, qualifie et relance les prospects tout seul
+Page : https://maximefarineau.com/projets/time-saving.html
+
+- Client : Time Saving
+- Secteur : SaaS · CRM
+- Lieu : France
+- Année : 2026
+- Type : SaaS · CRM de prospection automatisée
+- Technologies : Next.js, PostgreSQL, Gemini API, Google Places · Sirene
+
+Time Saving est un CRM de prospection automatique qui s'installe dans une entreprise. Il cherche des prospects via Google Places et la base Sirene, les qualifie avec l'IA Gemini à partir de leur fiche Google, de leur site et de leurs réseaux, puis envoie des e-mails personnalisés et relance automatiquement à J+4, J+7 et J+12. J'ai conçu et développé le produit.
+
+**L'enjeu.** Prospecter, c'est répéter quatre gestes : chercher, trier, écrire, relancer. Chacun prend du temps, et la relance est celle qu'on oublie. L'outil devait enchaîner les quatre sans intervention, et rester fiable quand plusieurs entreprises l'utilisent en parallèle.
+
+**La solution.** Un moteur de recherche interroge Google Places et la base Sirene, puis crée une fiche par prospect. Gemini attribue un score et rédige un e-mail propre à chaque entreprise. Les campagnes partent, puis trois relances suivent à J+4, J+7 et J+12. Un tableau de bord donne l'état de chaque campagne, et l'application est déployée en multi-tenant : chaque entreprise a son espace.
+
+**Ce qui a été livré :**
+- Recherche multi-sources : Google Places, base Sirene et analyse des sites web des prospects.
+- Qualification par IA : Score attribué par Gemini à partir de la fiche Google, du site et des réseaux.
+- E-mails personnalisés : Un message rédigé pour chaque prospect, pas un publipostage.
+- Relances automatiques : Trois relances envoyées à J+4, J+7 et J+12, sans intervention.
+- Tableau de bord et campagnes : Campagnes, prospects web, prospects B2B et suivi des envois.
+- Installation en entreprise : Déploiement multi-tenant et accompagnement à la prise en main.
+
+**Rôle de Maxime Farineau.** Conception produit, développement full stack, intégration des API (Google Places, Sirene, Gemini), automatisation des e-mails et déploiement multi-tenant.
+
+### La Marine — Le site et la réservation en ligne d’un restaurant ouvert en 1915
+Page : https://maximefarineau.com/projets/la-marine.html
+Site en ligne : https://www.lamarine-quiberon.fr/
+
+- Client : La Marine
+- Secteur : Restauration
+- Lieu : Quiberon
+- Année : 2026
+- Type : Site restaurant · réservation
+- Technologies : Next.js, Node.js, PostgreSQL
+
+La Marine est un restaurant et bar de fruits de mer et de poisson, ouvert en 1915 au 20 quai de l'Océan, face au port Maria, à Quiberon. J'ai conçu son site : une vitrine qui raconte la maison (histoire, carte, cocktails, galerie), un système de réservation de table et un back-office pour l'équipe.
+
+**L'enjeu.** Une maison ouverte depuis plus d'un siècle a une histoire à raconter, mais le visiteur vient d'abord pour deux choses : voir la carte et réserver. Le site devait servir les deux sans sacrifier l'identité du lieu.
+
+**La solution.** L'identité marine du restaurant guide tout le design. Le site présente l'histoire de la maison, la carte, les cocktails et une galerie, et la réservation de table se fait en ligne. L'équipe gère les réservations depuis un back-office dédié, et les pages portent les données de référencement local pour Quiberon.
+
+**Ce qui a été livré :**
+- Vitrine et identité marine : Histoire de la maison, carte, cocktails et galerie photo.
+- Réservation de table : Le client réserve sa table en ligne, sans téléphoner.
+- Back-office restaurateur : Suivi et gestion des réservations par l'équipe.
+- SEO local : Données structurées et contenus ciblés sur Quiberon et le port Maria.
+
+**Rôle de Maxime Farineau.** Direction artistique, développement du site vitrine, de l'espace restaurateur et du module de réservation.
+
+### Geostia — Le logiciel qui mesure si les IA citent votre marque
+Page : https://maximefarineau.com/projets/geostia.html
+Site en ligne : https://www.geostia.com/
+
+- Client : Geostia
+- Secteur : SaaS · GEO
+- Lieu : France
+- Année : 2026
+- Type : SaaS · visibilité dans les IA
+- Technologies : Next.js, API des modèles de langage, PostgreSQL
+
+Geostia est un logiciel français de GEO (Generative Engine Optimization) que j'ai cofondé et développé. Chaque jour, il pose les questions de vos clients à trois moteurs d'IA choisis parmi huit, puis mesure si votre marque est citée, à quel rang, sur quel ton et face à quels concurrents. Il classe ensuite les sources et les actions qui peuvent changer la réponse.
+
+**L'enjeu.** Les réponses des IA changent d'un jour à l'autre et d'un modèle à l'autre. Une capture d'écran ne prouve rien : pour savoir si une marque est réellement citée, il faut rejouer les mêmes questions dans la durée et compter.
+
+**La solution.** Chaque espace de suivi choisit ses questions, posées sans le nom de la marque, et trois moteurs parmi ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude, Grok et Le Chat de Mistral. Geostia interroge les moteurs chaque jour, lit chaque réponse et en tire un score de visibilité, un taux de citation, une position moyenne et une part de voix. Un audit vérifie que le site est lisible par les robots IA, et un plan d'actions priorisé indique quoi corriger.
+
+**Ce qui a été livré :**
+- Questions suivies chaque jour : Les questions de vos clients, rejouées quotidiennement sur trois moteurs.
+- Citation, rang et ton : Pour chaque réponse : la marque est-elle citée, à quelle place, en quels termes.
+- Part de voix et concurrents : Qui est cité à votre place, et à quelle fréquence.
+- Sources citées : Les pages sur lesquelles les IA s'appuient pour répondre.
+- Audit de lisibilité : Accès des robots IA, lecture sans JavaScript, données structurées.
+- Plan d’actions priorisé : Des actions classées de P1 à P3, puis des campagnes et des rapports.
+
+**Rôle de Maxime Farineau.** Cofondateur. Conception produit et développement du SaaS : suivi des questions, lecture des réponses, sources citées, audit de lisibilité et actions priorisées.
+
+
+## GEO (Generative Engine Optimization)
+
+Le GEO (Generative Engine Optimization) consiste à mesurer et améliorer la présence d'une entreprise dans les réponses des IA génératives. Quand un prospect demande « quelle entreprise choisir », ChatGPT, Gemini, Perplexity, Claude et les AI Overviews de Google citent quelques marques. L'audit dit si vous en faites partie, ce que les modèles affirment à votre sujet, et quels contenus ou signaux manquent pour être cité.
+
+1. **Les questions de vos clients.** Les vraies questions de votre marché, posées plusieurs fois sur chaque modèle, en session neutre. On note la mention, la place dans la réponse, la tonalité, les sources citées et les concurrents.
+2. **La citabilité de vos pages.** Pages lisibles par les robots IA, réponse claire dès les premières lignes, titres autonomes, données structurées et identité cohérente : nom, auteur, activité.
+3. **Le plan d’actions.** Un score de visibilité, un taux de citation et une part de voix, puis des actions classées par priorité. Geostia rejoue les questions chaque jour pour suivre l'effet.
+
+Moteurs concernés : ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews.
+
+## Questions fréquentes
+
+**Qui est Maxime Farineau ?**
+Maxime Farineau est un développeur web full stack freelance et consultant GEO basé à Biarritz. Il crée des sites vitrines, des boutiques en ligne et des applications web sur mesure, et audite la visibilité des marques dans les IA génératives. Il a cofondé Geostia, un logiciel de suivi GEO.
+
+**Combien coûte un site internet à Biarritz ?**
+Un site vitrine sur mesure démarre à 700 € et une boutique en ligne à 1 800 €. Les applications web, les intégrations d'IA et les audits GEO sont chiffrés sur devis, selon le périmètre.
+
+**Quels sont les délais de réalisation ?**
+En moyenne 4 semaines pour un site vitrine, 8 semaines pour un site e-commerce et autour de 12 semaines pour une application web. Le calendrier précis figure dans le devis.
+
+**Travaillez-vous uniquement à Biarritz ?**
+Non. Je travaille avec des entreprises de Biarritz, Anglet, Bayonne et de toute la côte basque, mais aussi partout en France. Le restaurant La Marine, à Quiberon, fait par exemple partie de mes clients.
+
+**Quelles technologies utilisez-vous ?**
+React et Next.js pour les interfaces, Node.js et Python côté serveur, PostgreSQL pour les données, Stripe pour le paiement. Pour l'e-commerce : Shopify et PrestaShop. Pour l'animation : GSAP, Framer Motion, WebGL et CSS 3D.
+
+**Qu’est-ce que le GEO ?**
+Le GEO (Generative Engine Optimization) améliore la façon dont une marque est citée dans les réponses de ChatGPT, Gemini, Perplexity, Claude et des AI Overviews de Google. Il complète le SEO classique, qui vise le classement dans les liens de Google.
+
+**Que contient un audit GEO ?**
+Un audit GEO teste les questions que posent vos clients sur plusieurs modèles, puis mesure les mentions, la position, la tonalité, les sources citées et les concurrents. Il vérifie aussi l'accès des robots IA et la citabilité des pages, et se conclut par un plan d'actions priorisé.
+
+**Assurez-vous la maintenance après la mise en ligne ?**
+Oui : mises à jour de sécurité, sauvegardes, supervision, petites évolutions et rapport mensuel. La maintenance est proposée à la fin de chaque projet, sans obligation.

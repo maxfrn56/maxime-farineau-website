@@ -1,20 +1,46 @@
 # Maxime Farineau
 
-Développeur web full stack freelance et consultant GEO (Generative Engine Optimization).
-Site : https://maximefarineau.com/
-Contact : contact@maximefarineau.com
+> Maxime Farineau est développeur web full stack freelance et consultant GEO à Biarritz. Il conçoit des sites vitrines, des boutiques en ligne et des applications web sur mesure pour les entreprises du Pays Basque et de toute la France, et audite la façon dont les marques sont citées par ChatGPT, Gemini, Perplexity et les AI Overviews de Google. Il est le cofondateur de Geostia, un logiciel de suivi de la visibilité dans les IA.
 
-## Offre
+- Activité : Développeur web full stack freelance et consultant GEO
+- Lieu : Biarritz (64200), Pays Basque, France
+- Zone d'intervention : Biarritz, Anglet, Bayonne, Bidart, Guéthary, Saint-Jean-de-Luz, Hendaye ; france entière, à distance
+- Contact : contact@maximefarineau.com · 06 69 34 74 43
+- Site : https://maximefarineau.com/
 
-Maxime Farineau conçoit des sites vitrine, e-commerce et applications web, et audite la visibilité des marques dans les réponses des IA génératives.
+## Services
 
-Le GEO mesure si une marque est citée par ChatGPT, Gemini, Perplexity, Claude et les AI Overviews de Google, à quel rang, sur quel ton, face à quels concurrents, puis priorise les corrections (accès des robots, citabilité des pages, sources).
+- [Création de site internet à Biarritz](https://maximefarineau.com/services/creation-site-internet-biarritz.html) : Un site qui présente votre activité avec clarté, se charge vite et vous ressemble. À partir de 700 €.
+- [Création de site e-commerce à Biarritz et au Pays Basque](https://maximefarineau.com/services/site-e-commerce.html) : Une boutique pensée pour vendre : parcours d'achat fluide, paiement sécurisé, gestion simple. À partir de 1 800 €.
+- [Développement d’application web et de SaaS sur mesure](https://maximefarineau.com/services/application-web-sur-mesure.html) : Outils métier, SaaS et plateformes : robustes, évolutifs et pensés pour ceux qui les utilisent. Sur devis.
+- [Audit GEO : votre marque est-elle citée par les IA ?](https://maximefarineau.com/services/audit-geo.html) : Le GEO fait citer votre entreprise dans les réponses de ChatGPT, Gemini, Perplexity, Claude et des AI Overviews. Sur devis.
+- [Intégration d’IA et automatisation pour les entreprises](https://maximefarineau.com/services/integration-ia.html) : Automatisez les tâches répétitives et enrichissez vos outils avec des assistants IA sur mesure. Sur devis.
+- API & intégrations : Reliez votre site ou votre application à vos outils : CRM, paiement, ERP, newsletter, automatisations.
+- SEO & référencement local : Un référencement naturel durable sur Google, et une présence locale solide à Biarritz et au Pays Basque.
+- UX/UI & design : Interfaces claires et identité visuelle cohérente, du wireframe au design system.
+- Maintenance & évolution : Votre site reste sécurisé, rapide et à jour : corrections, évolutions et supervision.
 
-Outil associé : Geostia (https://www.geostia.com/) pose chaque jour les questions des clients à trois moteurs parmi huit et suit citations, part de voix et actions.
+## Projets réalisés
+
+- [Saline Ceviche Bar](https://maximefarineau.com/projets/saline-ceviche.html) (2024, Biarritz) : Site vitrine, réservation de table, commande en ligne payée par Stripe et back-office pour Saline Ceviche Bar, restaurant de ceviche au 62 rue Gambetta, à Biarritz.
+- [Cap'Nage](https://maximefarineau.com/projets/cap-nage.html) (2024, Anglet · Biarritz · Bayonne) : Site et réservation de créneaux en ligne pour Cap'Nage, maître-nageuse sauveteuse à Anglet, Biarritz et Bayonne : cours de natation, aquafitness et préparation sportive.
+- [SimplyLeads](https://maximefarineau.com/projets/simply-leads.html) (2025, France) : SimplyLeads est un SaaS de prospection pour freelances et PME : recherche de prospects qualifiés à partir de données publiques, tableau de bord, automatisations et exports.
+- [JMMC Shop](https://maximefarineau.com/projets/jmmc-shop.html) (2024, France) : Boutique en ligne PrestaShop pour JMMC Shop, marque de sacs et de petite maroquinerie en cuir : mise en scène des collections, paiement Stripe, site en français et en anglais.
+- [Laetitia Nutrition](https://maximefarineau.com/projets/laetitia-nutrition.html) (2025, France) : Site vitrine et blog pour une diététicienne indépendante : ton rassurant, prise de rendez-vous en ligne et contenus éditoriaux pensés pour le référencement local.
+- [Time Saving](https://maximefarineau.com/projets/time-saving.html) (2026, France) : Time Saving est un CRM de prospection automatisée : recherche de prospects via Google Places et la base Sirene, qualification par IA (Gemini), e-mails personnalisés et relances à J+4, J+7 et J+12.
+- [La Marine](https://maximefarineau.com/projets/la-marine.html) (2026, Quiberon) : Site vitrine, réservation de table et back-office pour La Marine, restaurant et bar de fruits de mer ouvert en 1915 face au port Maria, à Quiberon.
+- [Geostia](https://maximefarineau.com/projets/geostia.html) (2026, France) : Geostia est un logiciel français de GEO cofondé par Maxime Farineau : il pose chaque jour les questions de vos clients aux IA et mesure si votre marque est citée, à quel rang et face à qui.
+
+## GEO (Generative Engine Optimization)
+
+Le GEO (Generative Engine Optimization) consiste à mesurer et améliorer la présence d'une entreprise dans les réponses des IA génératives. Quand un prospect demande « quelle entreprise choisir », ChatGPT, Gemini, Perplexity, Claude et les AI Overviews de Google citent quelques marques. L'audit dit si vous en faites partie, ce que les modèles affirment à votre sujet, et quels contenus ou signaux manquent pour être cité.
+
+- [Audit GEO](https://maximefarineau.com/services/audit-geo.html)
+- [Geostia](https://www.geostia.com/) : logiciel de suivi GEO cofondé par Maxime Farineau
 
 ## Pages
 
-- Accueil : https://maximefarineau.com/
-- Section GEO : https://maximefarineau.com/#geo
-- Geostia : https://maximefarineau.com/projets/geostia.html
-- Mentions légales : https://maximefarineau.com/mentions-legales.html
+- [Accueil](https://maximefarineau.com/)
+- [Tous les projets](https://maximefarineau.com/projets/)
+- [Contact](https://maximefarineau.com/contact.html)
+- [Version complète pour les modèles de langage](https://maximefarineau.com/llms-full.txt)

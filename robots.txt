@@ -1,3 +1,6 @@
+# maximefarineau.com — tout le site est ouvert à l'indexation,
+# y compris aux robots des moteurs d'IA (nommés ci-dessous pour lever toute ambiguïté).
+
 User-agent: *
 Allow: /
 
@@ -13,13 +16,32 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
 Sitemap: https://maximefarineau.com/sitemap.xml
 
-# Contexte pour les modèles de langage
+# Résumé du site pour les modèles de langage :
 # https://maximefarineau.com/llms.txt
+# https://maximefarineau.com/llms-full.txt
