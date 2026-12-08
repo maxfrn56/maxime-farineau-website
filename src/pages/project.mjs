@@ -115,7 +115,7 @@ export function renderProject(p, assets) {
           ${introRest ? `<p class="case__intro-rest">${esc(typo(introRest))}</p>` : ''}
 
           ${block('enjeu', 'L’enjeu', `<p>${esc(typo(p.challenge))}</p>`)}
-          ${block('solution', 'La solution', `<p>${esc(typo(p.solution))}</p>`)}
+          ${block('solution', esc(typo(p.solutionTitle || 'La solution')), `<p>${esc(typo(p.solution))}</p>`)}
           ${block(
             'livrables',
             'Ce qui a été livré',

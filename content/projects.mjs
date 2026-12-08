@@ -76,6 +76,7 @@ export const projects = [
       "Cap'Nage est l'activité d'une maître-nageuse sauveteuse du Pays Basque, qui donne des cours de natation particuliers et collectifs, de l'aquafitness et de la préparation sportive à Anglet, Biarritz et Bayonne, en piscine comme dans l'océan. J'ai conçu son site et son parcours de réservation de créneaux en ligne.",
     challenge:
       "L'offre est variée : enfants, adultes qui ont peur de l'eau, sportifs, groupes, à domicile ou en piscine. Le visiteur devait trouver la prestation qui lui correspond en quelques secondes, puis réserver un créneau sans échange de messages.",
+    solutionTitle: 'Un site qui mène chaque visiteur à la réservation de son créneau',
     solution:
       "La page d'accueil pose deux choix clairs : réserver un créneau ou choisir son activité. Les prestations sont rangées par situation (séance individuelle, séances collectives, prestations particulières) et chaque page mène à la réservation. Un blog et une page de présentation installent la confiance avant la prise de contact.",
     features: [

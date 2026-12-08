@@ -7,3 +7,4 @@ node_modules/
 .pip-packages/
 _legacy/
 Claude outputs/
+.mcp.json

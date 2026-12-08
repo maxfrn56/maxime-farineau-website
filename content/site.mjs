@@ -104,6 +104,8 @@ export const services = [
       "Je crée des sites vitrines sur mesure pour les commerces, restaurants, indépendants et PME de Biarritz et du Pays Basque. Chaque site est conçu pour être trouvé sur Google, compris par les IA et simple à mettre à jour. Le tarif démarre à 700 € et la mise en ligne prend environ 4 semaines.",
     from: '700 €',
     delay: '4 semaines',
+    includesLead:
+      "Vous recevez un site en ligne, conçu sur mesure, prêt à être trouvé sur Google et cité par les IA, et vous savez le mettre à jour vous-même. Concrètement :",
     includes: [
       'Architecture SEO et structure sémantique dès le wireframe',
       'Design sur mesure et micro-interactions fluides',
@@ -128,6 +130,10 @@ export const services = [
         q: 'Pourrai-je modifier le site moi-même ?',
         a: "Oui. Selon le projet, le site est livré avec un CMS ou un back-office sur mesure, et une formation à la prise en main est incluse.",
       },
+      {
+        q: 'Pouvez-vous refondre un site existant au Pays Basque ?',
+        a: "Oui. Une refonte suit la même méthode qu'une création : je reprends ce qui fonctionne (contenus, adresses déjà référencées), je redirige les anciennes pages vers les nouvelles pour ne pas perdre le référencement, puis je refais la structure, le design et le code. Je travaille avec les entreprises de Biarritz, Anglet, Bayonne et de toute la côte basque.",
+      },
     ],
     cta: 'Parler de mon site vitrine',
   },
@@ -145,6 +151,8 @@ export const services = [
       "Je développe des boutiques en ligne sur Shopify, PrestaShop ou sur mesure (Node.js, React) pour les marques et commerçants du Pays Basque et d'ailleurs. Le tunnel de commande est conçu d'abord pour le mobile, le paiement passe par un prestataire sécurisé comme Stripe, et vous gérez produits et commandes vous-même. Le tarif démarre à 1 800 € pour une mise en ligne en 8 semaines environ.",
     from: '1 800 €',
     delay: '8 semaines',
+    includesLead:
+      "Vous recevez une boutique prête à vendre : catalogue en ligne, paiement encaissé, commandes que vous gérez vous-même. Concrètement :",
     includes: [
       'Shopify, PrestaShop ou solution sur mesure Node.js / React',
       'Tunnel de commande optimisé pour le mobile',
@@ -181,6 +189,8 @@ export const services = [
       "Je conçois et développe des applications web sur mesure : outils métier, back-offices, plateformes de réservation et SaaS complets. Je couvre tout le cycle, de la conception produit au déploiement, avec React ou Next.js côté interface et Node.js ou Python côté serveur. Trois SaaS livrés en donnent la mesure : Geostia, Time Saving et SimplyLeads.",
     from: null,
     delay: '12 semaines',
+    includesLead:
+      "Vous recevez une application en production, hébergée, documentée et transmissible à une autre équipe, avec une première version utilisable en 12 semaines environ. Concrètement :",
     includes: [
       'Architecture React / Next.js et API Node.js ou Python',
       'Authentification, rôles, tableaux de bord et workflows',
@@ -200,6 +210,10 @@ export const services = [
         q: 'Quelles technologies pour une application web ?',
         a: "React ou Next.js pour l'interface, Node.js ou Python pour le serveur, PostgreSQL pour les données. Le choix final dépend de votre équipe, de vos outils existants et des intégrations à prévoir.",
       },
+      {
+        q: 'Pouvez-vous intégrer une API de paiement dans un site existant ?',
+        a: "Oui. J'intègre Stripe (paiement, abonnements, webhooks) dans un site ou une application déjà en ligne, sans tout reconstruire. Pour Saline Ceviche Bar, à Biarritz, j'ai relié la commande en ligne à Stripe Checkout : chaque paiement confirmé est synchronisé avec le serveur du restaurant par webhook.",
+      },
     ],
     cta: 'Concevoir mon application',
   },
@@ -218,6 +232,8 @@ export const services = [
       "Un audit GEO mesure si les IA génératives citent votre marque quand vos clients leur posent leurs questions, à quel rang, sur quel ton et face à quels concurrents. Je teste vos requêtes métier sur plusieurs modèles, je vérifie que vos pages sont lisibles et citables par les robots IA, puis je vous remets un plan d'actions priorisé. Le suivi dans la durée se fait avec Geostia, le logiciel que j'ai cofondé.",
     from: null,
     delay: null,
+    includesLead:
+      "Vous recevez une mesure de votre visibilité dans les IA et un plan d'actions classé par priorité, que vous pouvez appliquer vous-même ou me confier. Concrètement :",
     includes: [
       'Audit multi-modèles : mention, position, tonalité, sources et concurrents',
       'Accès des robots IA (GPTBot, ClaudeBot, PerplexityBot) et contenu lisible sans JavaScript',
@@ -241,6 +257,10 @@ export const services = [
         q: 'Un audit GEO garantit-il d’être cité ?',
         a: "Non. L'audit mesure votre situation et classe les actions par priorité. La mesure est disponible tout de suite, mais aucun délai ne peut être garanti pour l'effet des actions, car chaque modèle évolue à son rythme.",
       },
+      {
+        q: 'Faites-vous aussi du référencement SEO classique à Anglet, Biarritz ou Bayonne ?',
+        a: "Oui. Pour un site de services, l'audit SEO couvre la technique (vitesse, balises, sitemap, données structurées), le contenu et le référencement local : fiche Google Business, avis, citations locales. Il est rendu en 10 jours environ. Je travaille avec les entreprises d'Anglet, Biarritz et Bayonne, et je combine souvent SEO et GEO, puisqu'une page bien structurée sert les deux.",
+      },
     ],
     cta: 'Auditer ma visibilité IA',
   },
@@ -249,13 +269,13 @@ export const services = [
     page: true,
     name: 'Intégration IA',
     navName: 'Intégration IA',
-    h1: 'Intégration d’IA et automatisation pour les entreprises',
+    h1: 'Intégration d’IA dans le site et les outils des PME du Pays Basque',
     metaTitle: 'Intégration IA & automatisation | Maxime Farineau',
     metaDescription:
       "Assistants IA, RAG sur vos documents, automatisation de la prospection et du support : OpenAI, Anthropic, Gemini ou open source, dans le respect du RGPD.",
     lead: 'Automatisez les tâches répétitives et enrichissez vos outils avec des assistants IA sur mesure.',
     answer:
-      "J'intègre des modèles d'IA dans vos outils existants : assistants qui répondent à partir de vos documents, qualification automatique de prospects, rédaction d'e-mails personnalisés, reporting. Je travaille avec les modèles d'OpenAI, d'Anthropic, de Google (Gemini) ou open source, avec un hébergement européen possible. Un premier prototype est en général livré en 3 semaines.",
+      "Développeur freelance à Biarritz, j'intègre des modèles d'IA dans le site et les outils existants des PME du Pays Basque et d'ailleurs : assistants qui répondent à partir de vos documents, qualification automatique de prospects, rédaction d'e-mails personnalisés, reporting. Je travaille avec les modèles d'OpenAI, d'Anthropic, de Google (Gemini) ou open source, avec un hébergement européen possible. Un premier prototype est en général livré en 3 semaines.",
     from: null,
     delay: '3 semaines pour un prototype',
     includes: [
@@ -271,6 +291,10 @@ export const services = [
       {
         q: 'Mes données sont-elles envoyées à des tiers ?',
         a: "Cela dépend du modèle choisi. Quand la confidentialité l'exige, l'intégration s'appuie sur un hébergement européen ou sur un modèle open source hébergé chez vous. Ce point est tranché avant tout développement.",
+      },
+      {
+        q: 'Quelle IA intégrer dans le site d’une PME ?',
+        a: "Les besoins les plus fréquents sont un assistant qui répond aux visiteurs à partir de vos propres documents (tarifs, horaires, fiches produits), le tri automatique des demandes reçues par le formulaire et la rédaction de réponses à valider. Je commence par un prototype livré en 3 semaines environ, pour vérifier l'utilité avant d'aller plus loin.",
       },
     ],
     cta: 'Explorer l’intégration IA',
@@ -407,6 +431,14 @@ export const faq = [
   {
     q: 'Travaillez-vous uniquement à Biarritz ?',
     a: "Non. Je travaille avec des entreprises de Biarritz, Anglet, Bayonne et de toute la côte basque, mais aussi partout en France. Le restaurant La Marine, à Quiberon, fait par exemple partie de mes clients.",
+  },
+  {
+    q: 'Pourquoi un développeur indépendant plutôt qu’une agence pour un site vitrine à Anglet ou Biarritz ?',
+    a: "Avec un développeur indépendant, la personne qui établit le devis est celle qui conçoit, développe et met en ligne le site : vous avez un seul interlocuteur du premier échange à la maintenance. Basé à Biarritz, je crée des sites vitrines à partir de 700 €, en 4 semaines environ, pour des clients d'Anglet, Biarritz et Bayonne, comme Cap'Nage, maître-nageuse à Anglet.",
+  },
+  {
+    q: 'Pouvez-vous créer mon site vitrine et auditer ma visibilité dans les IA ?',
+    a: "Oui, c'est le même interlocuteur pour les deux. Je crée le site vitrine pour qu'il soit lisible par les robots des IA (texte sans JavaScript, réponses directes, données structurées), puis l'audit GEO mesure si ChatGPT, Gemini, Perplexity, Claude et les AI Overviews de Google citent votre entreprise. J'interviens à Anglet, Biarritz, Bayonne et partout en France.",
   },
   {
     q: 'Quelles technologies utilisez-vous ?',

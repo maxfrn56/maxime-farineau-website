@@ -14,7 +14,7 @@
 - [Création de site e-commerce à Biarritz et au Pays Basque](https://maximefarineau.com/services/site-e-commerce.html) : Une boutique pensée pour vendre : parcours d'achat fluide, paiement sécurisé, gestion simple. À partir de 1 800 €.
 - [Développement d’application web et de SaaS sur mesure](https://maximefarineau.com/services/application-web-sur-mesure.html) : Outils métier, SaaS et plateformes : robustes, évolutifs et pensés pour ceux qui les utilisent. Sur devis.
 - [Audit GEO : votre marque est-elle citée par les IA ?](https://maximefarineau.com/services/audit-geo.html) : Le GEO fait citer votre entreprise dans les réponses de ChatGPT, Gemini, Perplexity, Claude et des AI Overviews. Sur devis.
-- [Intégration d’IA et automatisation pour les entreprises](https://maximefarineau.com/services/integration-ia.html) : Automatisez les tâches répétitives et enrichissez vos outils avec des assistants IA sur mesure. Sur devis.
+- [Intégration d’IA dans le site et les outils des PME du Pays Basque](https://maximefarineau.com/services/integration-ia.html) : Automatisez les tâches répétitives et enrichissez vos outils avec des assistants IA sur mesure. Sur devis.
 - API & intégrations : Reliez votre site ou votre application à vos outils : CRM, paiement, ERP, newsletter, automatisations.
 - SEO & référencement local : Un référencement naturel durable sur Google, et une présence locale solide à Biarritz et au Pays Basque.
 - UX/UI & design : Interfaces claires et identité visuelle cohérente, du wireframe au design system.

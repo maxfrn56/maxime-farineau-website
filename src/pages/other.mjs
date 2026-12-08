@@ -97,6 +97,7 @@ export function renderService(s, assets) {
       <div class="service__cols">
         <section class="service__block">
           <h2 class="case__h2">Ce qui est inclus</h2>
+          ${s.includesLead ? `<p>${esc(typo(s.includesLead))}</p>` : ''}
           <ul class="service__list">
             ${s.includes.map((li) => `<li>${esc(typo(li))}</li>`).join('\n            ')}
           </ul>

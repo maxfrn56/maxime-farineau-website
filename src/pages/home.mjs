@@ -15,7 +15,7 @@ const hero = () => html`
     <section id="hero" class="section section--hero hero" data-hero>
       <canvas class="hero__swell" data-swell aria-hidden="true"></canvas>
       <div class="hero__tag" data-enter>
-        <span class="tag-code">// turning complex ideas into functional websites</span>
+        <span class="tag-code">// sites, boutiques et applications pour les entreprises du Pays Basque</span>
       </div>
 
       <div class="hero__body">

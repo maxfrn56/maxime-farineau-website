@@ -2,7 +2,7 @@
 
 > Maxime Farineau est développeur web full stack freelance et consultant GEO à Biarritz. Il conçoit des sites vitrines, des boutiques en ligne et des applications web sur mesure pour les entreprises du Pays Basque et de toute la France, et audite la façon dont les marques sont citées par ChatGPT, Gemini, Perplexity et les AI Overviews de Google. Il est le cofondateur de Geostia, un logiciel de suivi de la visibilité dans les IA.
 
-Dernière mise à jour : 2026-12-06
+Dernière mise à jour : 2026-12-08
 Source : https://maximefarineau.com/
 
 ## Identité
@@ -43,6 +43,9 @@ Comptez environ 4 semaines entre la validation du devis et la mise en ligne d'un
 
 **Pourrai-je modifier le site moi-même ?**
 Oui. Selon le projet, le site est livré avec un CMS ou un back-office sur mesure, et une formation à la prise en main est incluse.
+
+**Pouvez-vous refondre un site existant au Pays Basque ?**
+Oui. Une refonte suit la même méthode qu'une création : je reprends ce qui fonctionne (contenus, adresses déjà référencées), je redirige les anciennes pages vers les nouvelles pour ne pas perdre le référencement, puis je refais la structure, le design et le code. Je travaille avec les entreprises de Biarritz, Anglet, Bayonne et de toute la côte basque.
 
 ### Création de site e-commerce à Biarritz et au Pays Basque
 Page : https://maximefarineau.com/services/site-e-commerce.html
@@ -86,6 +89,9 @@ Une première version utilisable demande en général autour de 12 semaines. Le 
 **Quelles technologies pour une application web ?**
 React ou Next.js pour l'interface, Node.js ou Python pour le serveur, PostgreSQL pour les données. Le choix final dépend de votre équipe, de vos outils existants et des intégrations à prévoir.
 
+**Pouvez-vous intégrer une API de paiement dans un site existant ?**
+Oui. J'intègre Stripe (paiement, abonnements, webhooks) dans un site ou une application déjà en ligne, sans tout reconstruire. Pour Saline Ceviche Bar, à Biarritz, j'ai relié la commande en ligne à Stripe Checkout : chaque paiement confirmé est synchronisé avec le serveur du restaurant par webhook.
+
 ### Audit GEO : votre marque est-elle citée par les IA ?
 Page : https://maximefarineau.com/services/audit-geo.html
 
@@ -109,10 +115,13 @@ L'audit porte sur ChatGPT, Gemini, Perplexity, Claude et les AI Overviews de Goo
 **Un audit GEO garantit-il d’être cité ?**
 Non. L'audit mesure votre situation et classe les actions par priorité. La mesure est disponible tout de suite, mais aucun délai ne peut être garanti pour l'effet des actions, car chaque modèle évolue à son rythme.
 
-### Intégration d’IA et automatisation pour les entreprises
+**Faites-vous aussi du référencement SEO classique à Anglet, Biarritz ou Bayonne ?**
+Oui. Pour un site de services, l'audit SEO couvre la technique (vitesse, balises, sitemap, données structurées), le contenu et le référencement local : fiche Google Business, avis, citations locales. Il est rendu en 10 jours environ. Je travaille avec les entreprises d'Anglet, Biarritz et Bayonne, et je combine souvent SEO et GEO, puisqu'une page bien structurée sert les deux.
+
+### Intégration d’IA dans le site et les outils des PME du Pays Basque
 Page : https://maximefarineau.com/services/integration-ia.html
 
-J'intègre des modèles d'IA dans vos outils existants : assistants qui répondent à partir de vos documents, qualification automatique de prospects, rédaction d'e-mails personnalisés, reporting. Je travaille avec les modèles d'OpenAI, d'Anthropic, de Google (Gemini) ou open source, avec un hébergement européen possible. Un premier prototype est en général livré en 3 semaines.
+Développeur freelance à Biarritz, j'intègre des modèles d'IA dans le site et les outils existants des PME du Pays Basque et d'ailleurs : assistants qui répondent à partir de vos documents, qualification automatique de prospects, rédaction d'e-mails personnalisés, reporting. Je travaille avec les modèles d'OpenAI, d'Anthropic, de Google (Gemini) ou open source, avec un hébergement européen possible. Un premier prototype est en général livré en 3 semaines.
 
 - Tarif : sur devis
 - Délai indicatif : 3 semaines pour un prototype
@@ -125,6 +134,9 @@ Pour qui : Équipes commerciales, support et opérations qui perdent du temps su
 
 **Mes données sont-elles envoyées à des tiers ?**
 Cela dépend du modèle choisi. Quand la confidentialité l'exige, l'intégration s'appuie sur un hébergement européen ou sur un modèle open source hébergé chez vous. Ce point est tranché avant tout développement.
+
+**Quelle IA intégrer dans le site d’une PME ?**
+Les besoins les plus fréquents sont un assistant qui répond aux visiteurs à partir de vos propres documents (tarifs, horaires, fiches produits), le tri automatique des demandes reçues par le formulaire et la rédaction de réponses à valider. Je commence par un prototype livré en 3 semaines environ, pour vérifier l'utilité avant d'aller plus loin.
 
 ### API & intégrations
 
@@ -413,6 +425,12 @@ En moyenne 4 semaines pour un site vitrine, 8 semaines pour un site e-commerce e
 
 **Travaillez-vous uniquement à Biarritz ?**
 Non. Je travaille avec des entreprises de Biarritz, Anglet, Bayonne et de toute la côte basque, mais aussi partout en France. Le restaurant La Marine, à Quiberon, fait par exemple partie de mes clients.
+
+**Pourquoi un développeur indépendant plutôt qu’une agence pour un site vitrine à Anglet ou Biarritz ?**
+Avec un développeur indépendant, la personne qui établit le devis est celle qui conçoit, développe et met en ligne le site : vous avez un seul interlocuteur du premier échange à la maintenance. Basé à Biarritz, je crée des sites vitrines à partir de 700 €, en 4 semaines environ, pour des clients d'Anglet, Biarritz et Bayonne, comme Cap'Nage, maître-nageuse à Anglet.
+
+**Pouvez-vous créer mon site vitrine et auditer ma visibilité dans les IA ?**
+Oui, c'est le même interlocuteur pour les deux. Je crée le site vitrine pour qu'il soit lisible par les robots des IA (texte sans JavaScript, réponses directes, données structurées), puis l'audit GEO mesure si ChatGPT, Gemini, Perplexity, Claude et les AI Overviews de Google citent votre entreprise. J'interviens à Anglet, Biarritz, Bayonne et partout en France.
 
 **Quelles technologies utilisez-vous ?**
 React et Next.js pour les interfaces, Node.js et Python côté serveur, PostgreSQL pour les données, Stripe pour le paiement. Pour l'e-commerce : Shopify et PrestaShop. Pour l'animation : GSAP, Framer Motion, WebGL et CSS 3D.
