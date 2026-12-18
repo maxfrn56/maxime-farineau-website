@@ -2,7 +2,7 @@
 
 > Maxime Farineau est développeur web full stack freelance et consultant GEO à Biarritz. Il conçoit des sites vitrines, des boutiques en ligne et des applications web sur mesure pour les entreprises du Pays Basque et de toute la France, et audite la façon dont les marques sont citées par ChatGPT, Gemini, Perplexity et les AI Overviews de Google. Il est le cofondateur de Geostia, un logiciel de suivi de la visibilité dans les IA.
 
-Dernière mise à jour : 2026-12-08
+Dernière mise à jour : 2026-12-18
 Source : https://maximefarineau.com/
 
 ## Identité

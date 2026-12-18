@@ -1,7 +1,7 @@
 import { site, person, services, process, zone } from '../../content/site.mjs';
 import { projects, projectBySlug } from '../../content/projects.mjs';
 import { esc, html, typo, pad2 } from '../util.mjs';
-import { page, contactForm } from '../layout.mjs';
+import { page, contactForm, socialLinks } from '../layout.mjs';
 import { projectsIndexGraph, serviceGraph, contactGraph } from '../jsonld.mjs';
 import { mediaFor } from '../media.mjs';
 
@@ -191,7 +191,7 @@ export function renderContact(assets) {
             <div><dt>Téléphone</dt><dd><a href="tel:${person.phone}">${person.phoneDisplay}</a></dd></div>
             <div><dt>Localisation</dt><dd>${person.city} (${person.postalCode}), ${person.area}</dd></div>
             <div><dt>Zone d'intervention</dt><dd>${[...zone.primary, ...zone.nearby].join(', ')}. ${zone.remote}.</dd></div>
-            <div><dt>Réseaux</dt><dd><a href="${person.sameAs[0]}" target="_blank" rel="noopener me">LinkedIn</a> · <a href="${person.sameAs[1]}" target="_blank" rel="noopener me">GitHub</a></dd></div>
+            <div><dt>Réseaux</dt><dd>${socialLinks('contact')}</dd></div>
           </dl>
         </address>
         <div class="contact-page__form">

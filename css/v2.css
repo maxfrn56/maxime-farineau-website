@@ -680,6 +680,32 @@ a.contact__open-panel { text-decoration: none; }
   .footer__cols--v2 { grid-template-columns: 1fr; }
 }
 
+/* ─── Profils en ligne (LinkedIn, GitHub) ────────────────────────────── */
+
+.social { display: flex; align-items: center; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.social__link {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; margin: -6px;
+  color: inherit; opacity: 0.7; text-decoration: none; border: 0;
+  transition: opacity 0.3s, color 0.3s, transform 0.3s;
+}
+.social__link svg { width: 15px; height: 15px; display: block; }
+.social__link:hover { opacity: 1; transform: translateY(-1px); }
+.social__link:focus-visible { opacity: 1; outline: 1px solid currentColor; outline-offset: 2px; }
+
+.social--footer { color: var(--clr-muted-2); margin-right: auto; margin-left: 8px; }
+.social--footer .social__link:hover { color: var(--clr-light); }
+.social--menu { color: var(--clr-muted); margin-top: 8px; }
+.social--modal { color: #555; margin-top: 14px; }
+.social--modal .social__link:hover { color: #6ed888; }
+.social--contact { padding-top: 4px; }
+.social--contact .social__link { opacity: 0.85; }
+.contact-page__nap .social__link { border-bottom: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .social__link, .social__link:hover { transition: none; transform: none; }
+}
+
 /* ─── Bouton flottant ────────────────────────────────────────────────── */
 
 a.float-cta__btn { text-decoration: none; }
